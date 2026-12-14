@@ -89,6 +89,10 @@ If the file does not exist, the menu shows **File not found** and keeps
 **Copy Path** available. Images that an agent reads are often temporary copies, so
 **Show in Folder** can open a temp folder.
 
+### Compatibility with Better Paseo
+
+Better Paseo’s **Assistant markdown** setting renders file links in assistant replies without the `href` that Open With uses for its right-click menu. Turn off **Assistant markdown** in Better Paseo to use the Open With menu in those replies. If you keep the setting on, Better Paseo’s file hover card offers **Copy path** and **Open containing folder** for supported links.
+
 ## Add an app
 
 Choose **Edit apps…** at the bottom of either menu. Then choose **Add app** and
