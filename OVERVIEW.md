@@ -40,3 +40,5 @@ The daemon starts the app, so the app opens on the computer that runs the daemon
 Built-in paths are known for Windows and macOS. On Linux, the built-in apps must be on `PATH`. Program icons are read on Windows only. On other systems the menu shows a generic icon.
 
 The right-click menu works in the desktop and web apps. The mobile app has no right-click.
+
+Built by Stephen Zhou · [Follow on X](https://x.com/stv1024) · [More Paseo plugins](https://paseo.sh/plugins/stv1024)

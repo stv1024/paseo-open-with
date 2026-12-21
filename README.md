@@ -184,6 +184,8 @@ git tag -a v0.2.0 -m "Open With 0.2.0" && git push origin v0.2.0
 The tag push publishes the tarball. Then create the GitHub release from the tag.
 The official registry opens a bump PR for each new npm version.
 
+Built by Stephen Zhou · [Follow on X](https://x.com/stv1024) · [More Paseo plugins](https://paseo.sh/plugins/stv1024)
+
 ## License
 
 MIT

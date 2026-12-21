@@ -1,3 +1,4 @@
+import { AuthorFooter } from "./author";
 import { useCallback, useEffect, useState } from "react";
 import { Image, Pressable, Switch, Text, View } from "react-native";
 import { useRpc, useSettings, useTranslation, type PluginSurfaceProps } from "@getpaseo/plugin/client";
@@ -170,6 +171,7 @@ function Editor({
           onPress={() => void saveNow()}
         />
       </SettingsCard>
+      <AuthorFooter colors={c} />
     </View>
   );
 }

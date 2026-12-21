@@ -3,6 +3,10 @@ import { defineTranslations } from "@getpaseo/plugin/client";
 export const messages = defineTranslations({
   resources: {
     en: {
+      builtBy: "Built by Stephen Zhou",
+      followX: "Follow on X",
+      morePlugins: "More Paseo plugins",
+      linkError: "Could not open the link.",
       button: "Open with",
       settings: "Open With",
       edit: "Edit apps…",
@@ -39,6 +43,10 @@ export const messages = defineTranslations({
       cannotOpen: "Could not open",
     },
     "zh-CN": {
+      builtBy: "Stephen Zhou 开发",
+      followX: "在 X 上关注",
+      morePlugins: "更多 Paseo 插件",
+      linkError: "无法打开链接。",
       button: "用其他程序打开",
       settings: "Open With",
       edit: "编辑程序…",

@@ -40,3 +40,5 @@ Open With 已包含 File Links 插件的功能。如果装了 File Links，请�
 预置程序的路径支持 Windows 和 macOS。在 Linux 上，预置程序必须在 `PATH` 里。只在 Windows 上读取程序图标，其他系统显示通用图标。
 
 右键菜单支持桌面版和网页版。移动版没有右键。
+
+Stephen Zhou 开发 · [在 X 上关注](https://x.com/stv1024) · [更多 Paseo 插件](https://paseo.sh/plugins/stv1024)
