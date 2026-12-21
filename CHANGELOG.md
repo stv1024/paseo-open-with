@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.6
+
+- Find the author and more Paseo plugins at the bottom of Settings.
+- Document how custom message renderers can affect the file-link context menu. The launcher and file actions are unchanged.
+
 ## 0.2.5
 
 This release makes the plugin more robust and easier to diagnose for
